@@ -1,9 +1,11 @@
 ---
 title: Änderungsverlauf
-description: "26/11/2026: Klausel zu den Nutzungsbedingungen hinzufügen: Benannte Administratorkonten"
+description: "28/12/2026: Klausel zu den Nutzungsbedingungen hinzugefügt: Support nur für aktuelle Piwigo-Versionen (selbstgehostete Installationen)"
 ---
 
 # Änderungsverlauf
+
+28/12/2026: Klausel zu den Nutzungsbedingungen hinzugefügt: Support nur für aktuelle Piwigo-Versionen (selbstgehostete Installationen)
 
 26/11/2026: Klausel zu den Nutzungsbedingungen hinzufügen: Benannte Administratorkonten
 
