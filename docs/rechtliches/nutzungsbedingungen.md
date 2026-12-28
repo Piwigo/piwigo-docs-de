@@ -188,6 +188,8 @@ Sofern nicht ausdrücklich anders angegeben, umfassen die Support-Dienstleistung
 - spezifische Entwicklungen oder Änderungen am Quellcode von Piwigo,
 - Eingriffe in Plugins oder Komponenten, die nicht vom gebuchten Angebot abgedeckt sind.
 
+Die Support-Dienstleistungen gelten nur für Installationen, die die neueste stabile Version von Piwigo verwenden. Erscheint eine neue Hauptversion (zum Beispiel von 16 auf 17), hat der Nutzer 2 Wochen Zeit, das Update durchzuführen.
+
 Jeder Eingriff außerhalb des Support-Umfangs kann Gegenstand einer zusätzlichen Berechnung sein.
 
 ### 12.3 Geänderter Code und spezifische Umgebungen
